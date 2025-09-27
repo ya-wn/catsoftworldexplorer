@@ -1,0 +1,151 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+@font-face { 
+    font-family: W95; 
+    src: url('https://codehs.com/uploads/ef7830819681552a75476a81569a9f5a'); 
+}
+
+p{
+    font-family: W95 !important;
+    /*font-weight:bold !important;*/
+    margin:0px;
+}
+
+html{
+    height:100%;
+    scroll-behavior: smooth;
+    cursor: url("https://codehs.com/uploads/581055e272b3f11d9e76ad9957266f64"), auto; !important
+}
+body{
+    height:100%;
+    width:100%;
+    margin:0px;
+    
+    cursor: url("https://codehs.com/uploads/581055e272b3f11d9e76ad9957266f64"), auto; !important
+}
+
+div{
+    display:flex;
+    margin:0px;
+}
+.col{
+    flex-direction:column;
+}
+.row{
+    flex-direction:row;
+}
+
+#projectsIMG{
+    width:50%;
+    margin-top:30px;
+}
+
+#icon{
+    width:30px;
+}
+
+#backgroundToDo{
+    background-image: url("https://codehs.com/uploads/ef944d7e02c3ac1be727290e3a757d6d");
+}
+
+#longBox{
+    background-color:rgba(255,255,255, 0.7);
+    
+    width:50%;
+    margin:auto;
+    margin-top:80px;
+    align-items:center; 
+    padding-bottom:20px;
+}
+
+form,section{
+    /*form OR section*/
+    display:flex;
+    flex-direction:column;
+
+    width:80%; !important
+    max-width:600px;
+    margin:0 auto;
+}
+
+form textarea{
+    /*form AND section*/
+    font-family: W95 !important;
+    resize:none;
+    width:100%;
+    min-height:60px;
+    padding:14px; !important
+}
+
+form button{
+    /*form AND button*/
+    padding:4px;
+    
+}
+
+.todo,.todoContainer{
+    display:flex;
+    flex-direction:column;
+    
+}
+
+.todo{
+    border-width:2px;
+    border-style: solid;
+    border-color: #eee #aaa #aaa #eee; /*top, right, bottom, left*/
+    
+    padding:14px;
+    background-color:#ccc;
+    margin-bottom:0px;
+    margin-top:5px;
+}
+
+.iconButton{
+    text-align: center;
+    max-height:100%;
+    width:auto;
+    background-color:#ccc;
+    border: solid 2px transparent;
+    
+    padding:2px;
+}
+
+.iconButton:hover{
+    background-color:#ccc;
+    border-width:2px;
+    border-style: solid;
+    border-color: #eee #aaa #aaa #eee; /*top, right, bottom, left*/
+    
+    cursor: url("https://codehs.com/uploads/581055e272b3f11d9e76ad9957266f64"), auto;
+}
+
+.iconButton:active{
+    background-color:#ccc;
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #aaa #eee #eee #aaa; /*top, right, bottom, left*/
+}
+
+
+.buttonContainer{
+    display:flex;
+    margin-left:auto;
+    padding:2px;
+    border-width:2px;
+    border-style: solid;
+    border-color: #eee #aaa #aaa #eee; /*top, right, bottom, left*/
+}
+
+#formBox{
+    background-color:#ccc;
+    border-width:2px;
+    border-style: solid;
+    border-color: #eee #aaa #aaa #eee; /*top, right, bottom, left*/
+    padding:4px;
+    margin-bottom:15px;
+}

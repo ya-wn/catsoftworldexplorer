@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+      
+        <title>To Do List</title>
+        <link rel="stylesheet" type="text/css" href="todo.css"> 
+        <link rel="icon" href="https://codehs.com/uploads/02a4d5490c39a935125eb84740bf0858" type="image/gif">
+    </head>
+    
+    <body class="col" id="backgroundToDo">
+        <div class="col" id="longbox">
+            <img src="https://codehs.com/uploads/ba7ba4423908064355acb39aaf7ea188" id="projectsIMG">
+            
+            <form id="formBox">
+                <textarea placeholder="Enter To Do Item..." onsubmit="return false"></textarea>
+                <button id ="addBtn" class="iconButton" style="margin-top:10px; margin-bottom:5px;" type="button">
+                    <p>Add To Do</p>
+                </button>
+            </form>
+            
+            <section>
+                <p>Current To Do's...</p>
+                <div class="todoContainer">
+                    <div class="todo">
+                        <p>No avaliable todos, make some!</p>
+                        <div class="buttonContainer">
+                            <button class="iconButton">
+                                <img src="https://codehs.com/uploads/faa29aeeb28cecc7c70b4988f8e005e8" id="icon">
+                            </button>
+                            <button class="iconButton" style="margin-left:5px;">
+                                <img src="https://codehs.com/uploads/c5e2b48e7b8c7e4f94de1bd96477d342" id="icon">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <script src="todo.js"></script>
+        </div>
+    </body>
+</html>

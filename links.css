@@ -1,0 +1,96 @@
+@font-face { 
+    font-family: W95; 
+    src: url('https://codehs.com/uploads/ef7830819681552a75476a81569a9f5a'); 
+}
+
+p{
+    display:flex;
+    font-family: W95 !important;
+    /*font-weight:bold !important;*/
+    margin:0px;
+    justify-content:center !important;
+    align-items:center !important;
+}
+
+html{
+    height:100%;
+    scroll-behavior: smooth;
+    cursor: url("https://codehs.com/uploads/581055e272b3f11d9e76ad9957266f64"), auto; !important
+}
+body{
+    height:100%;
+    width:100%;
+    margin:0px;
+    
+    cursor: url("https://codehs.com/uploads/581055e272b3f11d9e76ad9957266f64"), auto; !important
+}
+
+div{
+    display:flex;
+    margin:0px;
+}
+.col{
+    flex-direction:column;
+}
+.row{
+    flex-direction:row;
+}
+
+.bigText{
+    font-size:30px;
+    margin:0; !important
+}
+
+#backgroundProjects{
+    background-image: url("https://codehs.com/uploads/4696ae10f329354c487016acdae1230c");
+}
+
+#backgroundApp{
+    background-image:url("https://codehs.com/uploads/53f74f7675c5c4dca3d4d1e01f1dbcb1");
+}
+
+#longBox{
+    background-color:rgba(255,255,255, 0.7);
+    
+    width:50%;
+    margin:auto;
+    margin-top:80px;
+    align-items:center; 
+}
+
+#projectsIMG{
+    width:50%;
+    margin-top:30px;
+    
+}
+
+#projectsIMG2{
+    width:70%;
+    margin:5px;
+}
+
+
+.projectQuick{
+    background-color:black;
+    font-size:25px;
+    margin-right:30px;
+    margin-bottom:20px;
+    text-decoration: underline;
+}
+
+.projectQuick:hover{
+    cursor: url("https://codehs.com/uploads/ef1be08cfdb40d9940a23175ff11c8a6"), auto;
+    text-decoration: none;
+}
+
+
+.projectbox{
+    border:solid 2px black;
+    height:100%;
+    width:90%;
+    margin-top:10px;
+    margin-bottom:10px;
+    background-color:white;
+    align-items:center;
+    justify-content:center;
+}

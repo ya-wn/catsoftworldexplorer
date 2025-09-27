@@ -1,0 +1,174 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+      
+        <title>Catsoft World Explorer</title>
+        <link rel="stylesheet" type="text/css" href="main.css"> 
+        <link rel="icon" href="https://codehs.com/uploads/02a4d5490c39a935125eb84740bf0858" type="image/gif">
+    </head>
+    
+    <script src="main.js"></script> <!--Java Script File-->
+    
+    <body class="col">
+        <div class="col" id ="top">
+            <div class="row" id="utilBar">
+                
+                <button type="button" class="utilButton">
+                    <p>File</p>
+                </button>
+                
+                <button type="button" class="utilButton">
+                    <p>Edit</p>
+                </button>
+                
+                <button type="button" class="utilButton">
+                    <p>View</p>
+                </button>
+                
+                <button type="button" class="utilButton">
+                    <p>Favorites</p>
+                </button>
+                
+                <button type="button" class="utilButton">
+                    <p>Tools</p>
+                </button>
+            
+                <button type="button" class="utilButton">
+                    <p>Help</p>
+                </button>
+            </div>
+            
+            <div class="row" id="menuBar">
+                <a href="javascript:window.history.back();" onmouseover="hoverBackColor()" onmouseout="hoverBackDark()">
+                    <button type="button" class="menuButton">
+                        <img class="menuIcon" src="https://codehs.com/uploads/8bb2a26e8d418d6a9c5fd42c9521ac89" id="BackIcon">
+                        <p class="menuText">Back</p>
+                    </button>
+                </a>
+                <a href="javascript:window.history.forward();" onmouseover="hoverForwColor()" onmouseout="hoverForwDark()">
+                    <button type="button" class="menuButton">
+                        <img class="menuIcon" src="https://codehs.com/uploads/42da0e2adfd69b27bc9d8a26c04ba816" id="ForwIcon">
+                        <p class="menuText">Forward</p>
+                    </button>
+                </a>
+                <a href="javascript:window.close();">
+                    <button type="button" class="menuButton">
+                        <img class="menuIcon" src="https://codehs.com/uploads/158475cebf1dd4d1472da7076c11209b" id="StopIcon">
+                        <p class="menuText">Stop</p>
+                    </button>
+                </a>
+                <a onclick="reload()">
+                    <button type="button" class="menuButton">
+                        <img class="menuIcon" src="https://codehs.com/uploads/ace3cb9e35090c2b9680f92c1d637e79" id="RefrIcon">
+                        <p class="menuText">Refresh</p>
+                    </button>
+                </a>
+                <a onclick="home()">
+                    <button type="button" class="menuButton">
+                        <img class="menuIcon" src="https://codehs.com/uploads/40985decb8ac80e0d2b8e02b8286a7c8" id="HomeIcon">
+                        <p class="menuText">Home</p>
+                    </button>
+                </a>
+                
+                <div class="divider"></div>
+                
+                <a onclick="searchButton()">
+                    <button type="button" class="menuButton">
+                        <img class="menuIcon" src="https://codehs.com/uploads/3c79e92c13736beef9ba689a9bd86aed" id="SearchIcon">
+                        <p class="menuText">Search</p>
+                    </button>
+                </a>
+                <a href="#">
+                    <button type="button" class="menuButton">
+                        <img class="menuIcon" src="https://codehs.com/uploads/62ff872eeab1e67160759f9dd2fb1e97" id="FavIcon">
+                        <p class="menuText">Favorites</p>
+                    </button>
+                </a>
+                <a href="#">
+                    <button type="button" class="menuButton">
+                        <img class="menuIcon" src="https://codehs.com/uploads/da3801599446412835c701ab820e9db0" id="HistIcon">
+                        <p class="menuText">History</p>
+                    </button>
+                </a>
+                
+                <div class="divider"></div>
+                
+                <a onclick="printPage()">
+                    <button type="button" class="menuButton">
+                        <img class="menuIcon" src="https://codehs.com/uploads/dbf5d3f0cfc3f0571ac39a76c387a5e2" id="PrintIcon">
+                        <p class="menuText">Print</p>
+                    </button>
+                </a>
+            </div>
+            
+            <div class="row" id="infoBar">
+                <p id ="address">Address:</p>
+                <div class="row" id="searchBar">
+                    <img src="https://codehs.com/uploads/d81666feaec2649e9b472ab1743378d4" id="searchBarIcon">
+                    <p id="addressText">https://aidanhoocodehsme-10457452.codehs.me/NewOld/home.html</p>
+                </div> 
+                <a onclick="reload()">
+                    <button type="button" class="goButton">
+                        <img id="goIcon" src="https://codehs.com/uploads/bcdd67c297211fed36aec6f36ac8c563">
+                        <p>Go</p>
+                    </button>
+                </a>
+            </div>
+            
+            <div class="row" id="linkBar">
+                <p id ="address" >Links:</p>
+                
+                <button type="button" class="utilButton" onclick="bio()">
+                    <img class="linkIcon" src="https://codehs.com/uploads/d81666feaec2649e9b472ab1743378d4">
+                    <p class="linkText">Autobiography</p>
+                </button>
+                <button type="button" class="utilButton" onclick="projects()">
+                    <img class="linkIcon" src="https://codehs.com/uploads/d81666feaec2649e9b472ab1743378d4">
+                    <p class="linkText">Coding Projects</p>
+                </button>
+                <button type="button" class="utilButton" onclick="todolist()">
+                    <img class="linkIcon" src="https://codehs.com/uploads/d81666feaec2649e9b472ab1743378d4">
+                    <p class="linkText">To Do List</p>
+                </button>
+                <button type="button" class="utilButton" onclick="racingApp()"> <!--add link to page-->
+                    <img class="linkIcon" src="https://codehs.com/uploads/d81666feaec2649e9b472ab1743378d4">
+                    <p class="linkText">Highlander Racing App</p>
+                </button>
+                <button type="button" class="utilButton">
+                    <img class="linkIcon" src="https://codehs.com/uploads/d81666feaec2649e9b472ab1743378d4">
+                    <p class="linkText">Coming Soon</p>
+                </button>
+                <button type="button" class="utilButton">
+                    <img class="linkIcon" src="https://codehs.com/uploads/d81666feaec2649e9b472ab1743378d4">
+                    <p class="linkText">Coming Soon</p>
+                </button>
+                <button type="button" class="utilButton">
+                    <img class="linkIcon" src="https://codehs.com/uploads/d81666feaec2649e9b472ab1743378d4">
+                    <p class="linkText">Coming Soon</p>
+                </button>
+            </div>
+        </div>
+        
+        <div class="col" id="mainBox">
+            <div id="webBox">
+                <iframe src="https://aidanhoocodehsme-10457452.codehs.me/NewOld/home.html" id="iFrameID" class="embedBox"></iframe>
+            </div>
+        </div>
+        
+        <div class="row" id="footer">
+            <div id="loadBox">
+                <img id="loadedIMG" src="https://codehs.com/uploads/d81666feaec2649e9b472ab1743378d4">
+                <p>Loaded</p>
+            </div>
+            <div id="madeBy">
+                <p>Created by Aidan Ho 2024-25</p>
+            </div>
+            <div id="interNet">
+                <img id="worldGlobe" src="https://codehs.com/uploads/228941d5050bac78d3a182789afc9aa5">
+                <p>Internet</p>
+            </div>
+        </div>
+    </body>
+</html>

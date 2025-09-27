@@ -1,0 +1,332 @@
+@font-face { 
+    font-family: W95; 
+    src: url('https://codehs.com/uploads/ef7830819681552a75476a81569a9f5a'); 
+}
+
+img{ 
+    image-rendering: optimizeSpeed;             /* STOP SMOOTHING, GIVE ME SPEED  */
+    image-rendering: -moz-crisp-edges;          /* Firefox                        */
+    image-rendering: -o-crisp-edges;            /* Opera                          */
+    image-rendering: -webkit-optimize-contrast; /* Chrome (and eventually Safari) */
+    image-rendering: pixelated;                 /* Universal support since 2021   */
+    image-rendering: optimize-contrast;         /* CSS3 Proposed                  */
+    -ms-interpolation-mode: nearest-neighbor;   /* IE8+                           */
+
+}
+
+p{
+    font-family: W95 !important;
+    /*font-weight:bold !important;*/
+    margin:0px;
+}
+
+html{
+    height:100%;
+}
+body{
+    height:100%;
+    width:100%;
+    margin:0px;
+    
+    cursor: url("https://codehs.com/uploads/581055e272b3f11d9e76ad9957266f64"), auto;
+}
+
+div{
+    display:flex;
+    margin:0px;
+}
+.col{
+    flex-direction:column;
+}
+.row{
+    flex-direction:row;
+}
+
+#top{
+    height:15%;
+    width:auto;
+    border-width:2px;
+    border-style: solid;
+    border-color: #aaa #eee #eee #aaa; /*top, right, bottom, left*/
+}
+
+#utilBar{
+    width:auto;
+    height:20%;
+    background-color:#ccc;
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #eee #aaa #aaa #eee; /*top, right, bottom, left*/
+    
+    padding-left:0px;
+}
+
+#granadaLink{
+    float:right;
+}
+
+#granadaLogo{
+    width:20px;
+}
+
+#menuBar{
+    width:auto;
+    height:40%;
+    background-color:#ccc;
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #eee #aaa #aaa #eee; /*top, right, bottom, left*/
+    
+    padding-left:0px;
+}
+
+#infoBar{
+    width:auto;
+    height:20%;
+    background-color:#ccc;
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #eee #aaa #aaa #eee; /*top, right, bottom, left*/
+}
+
+#address{
+    margin-top:auto;
+    margin-bottom:auto;
+    margin-left:10px;
+    margin-right:10px;
+}
+
+#searchBar{
+    width:100%;
+    background-color:white;
+    
+    font-size:15px;
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #aaa #eee #eee #aaa; /*top, right, bottom, left*/
+    padding-left:5px;
+    align-items:center; 
+}
+
+#searchBarIcon{
+    width:20px;
+    margin-right:5px;
+}
+
+#linkBar{
+    width:auto;
+    height:20%;
+    background-color:#ccc;
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #eee #aaa #aaa #eee; /*top, right, bottom, left*/
+}
+
+.linkIcon{
+    width:19px;
+    float:left;
+}
+
+.linkText{
+    margin-left:5px;
+    margin-top:1px;
+    float:right;
+}
+
+#mainBox{
+    height:81%;
+    background-color:#ccc;
+    align-items:center; 
+    justify-content:center;
+}
+
+#webBox{
+    height:97%;
+    width:99%;
+    background-color:white;
+    
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #000 #000 #000 #000; /*top, right, bottom, left*/
+}
+
+.embedBox{
+    width:100%; !important
+}
+
+#footer{
+    height:3%;
+    background-color:#ccc;
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #eee #aaa #aaa #eee; /*top, right, bottom, left*/
+}
+
+.utilButton{
+    text-align: center;
+    max-height:100%;
+    width:auto;
+    background-color:#ccc;
+    border: solid 2px transparent;
+    
+    font-size:14px;
+}
+
+.utilButton:hover{
+    background-color:#ccc;
+    border-width:2px;
+    border-style: solid;
+    border-color: #eee #aaa #aaa #eee; /*top, right, bottom, left*/
+
+    cursor: url("https://codehs.com/uploads/581055e272b3f11d9e76ad9957266f64"), auto;
+}
+
+.utilButton:active{
+    background-color:#ccc;
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #aaa #eee #eee #aaa; /*top, right, bottom, left*/
+}
+
+.menuText{
+    
+}
+
+.menuButton{
+    text-align: center;
+    height:100%;
+    width:75px;
+    background-color:#ccc;
+    border: solid 2px transparent;
+    
+    font-size:16px;
+}
+
+.menuButton:hover{
+    background-color:#ccc;
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #eee #aaa #aaa #eee; /*top, right, bottom, left*/
+    
+    cursor: url("https://codehs.com/uploads/581055e272b3f11d9e76ad9957266f64"), auto;
+}
+
+.menuButton:active{
+    background-color:#ccc;
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #aaa #eee #eee #aaa; /*top, right, bottom, left*/
+}
+
+.menuIcon{
+    width:40%; /*was 22px*/
+}
+
+.goButton{
+    text-align: center;
+    height:100%;
+    width:75px; 
+    
+    background-color:#ccc;
+    border: solid 2px transparent;
+    
+    font-size:15px;
+}
+.goButton:hover{
+    background-color:#ccc;
+    width:75px; 
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #eee #aaa #aaa #eee; /*top, right, bottom, left*/
+    
+    cursor: url("https://codehs.com/uploads/581055e272b3f11d9e76ad9957266f64"), auto;
+}
+
+.goButton:active{
+    background-color:#ccc;
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #aaa #eee #eee #aaa; /*top, right, bottom, left*/
+    }
+
+#goIcon{
+    width:20px;
+    float:left;
+}
+
+.divider{
+    width:0px;
+    border-width:2px;
+    border-style: solid;
+    border-color: #aaa #eee #eee #aaa; /*top, right, bottom, left*/
+    
+    margin-left:2px;
+    margin-right:2px;
+    
+    height:100%;
+}
+
+#loadBox{
+    width:78%;
+    height:auto;
+
+    border-width:2px;
+    border-style: solid;
+    border-color: #aaa #eee #eee #aaa; /*top, right, bottom, left*/
+    
+    font-size:15px;
+    padding-left:5px;
+    
+    align-items:center; 
+}
+
+#madeBy{
+    width:10%;
+    height:auto;
+
+    border-width:2px;
+    border-style: solid;
+    border-color: #aaa #eee #eee #aaa; /*top, right, bottom, left*/
+    
+    font-size:12px;
+    
+    align-items:center; 
+    justify-content:center;
+}
+
+#interNet{
+    text-align:center;
+    width:12%;!important
+    height:auto;
+    
+    border-width:2px;
+    border-style: solid;
+    border-color: #aaa #eee #eee #aaa; /*top, right, bottom, left*/
+    
+    align-items:center; 
+}
+
+#worldGlobe{
+    width:15px;
+    height:15px;
+    float:left;
+    margin-left:2px;
+    margin-right:8px;
+}
+
+#loadedIMG{
+    width:20px;
+    margin-right:10px;
+}
